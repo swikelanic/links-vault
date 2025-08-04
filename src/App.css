@@ -1,38 +1,149 @@
-.App {
-  text-align: center;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 2rem;
+  color: #333;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1 {
+  color: #1e40af; /* Cool blue shade */
+  margin-bottom: 1rem;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Search bar styling */
+input[type='search'] {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: #1e293b;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+  transition: border-color 0.2s ease-in-out;
+}
+input[type='search']:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 5px #3b82f6;
+}
+
+/* Form layout */
+.link-form {
+  display: grid;
+  grid-template-columns: 1.5fr 1.5fr 2fr 1.5fr auto;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: start;
+}
+
+.link-form input,
+.link-form textarea {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,0.1);
+  resize: vertical;
+  transition: border-color 0.2s ease-in-out;
+}
+.link-form input::placeholder,
+.link-form textarea::placeholder {
+  color: #94a3b8;
+}
+.link-form input:focus,
+.link-form textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px #60a5fa;
+}
+
+.link-form button {
+  background-color: #2563eb;
   color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.link-form button:hover {
+  background-color: #1e40af;
 }
 
-.App-link {
-  color: #61dafb;
+.link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.link-item {
+  background-color: #e0e7ff;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 8px rgba(34, 35, 58, 0.2);
+}
+
+.link-item h3 {
+  margin: 0 0 0.3rem 0;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.link-item a {
+  color: #3b82f6;
+  text-decoration: none;
+  word-break: break-word;
+}
+.link-item a:hover {
+  text-decoration: underline;
+}
+
+.link-item p {
+  color: #334155;
+  margin: 0.4rem 0;
+}
+
+.link-item .tags {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.link-item button {
+  background-color: #2563eb;
+  border: none;
+  color: white;
+  padding: 0.4rem 0.9rem;
+  margin-right: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease;
+}
+.link-item button:hover {
+  background-color: #1e40af;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 700px) {
+  .link-form {
+    grid-template-columns: 1fr;
+    gap: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+  .link-form button {
+    width: 100%;
   }
 }
